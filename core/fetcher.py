@@ -11,7 +11,13 @@ class Fetcher:
 
 class Realfetcher(Fetcher):
     def fetch(self, url):
-        pass
+        self.link = url["url"]
+        if url["method"] == "GET":
+            pass
+        elif url["method"] == "POST":
+            pass
+        elif url["method"] == "DEL": 
+            pass
     
 class Fakefetcher(Fetcher):
     @classmethod

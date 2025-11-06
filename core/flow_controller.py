@@ -4,7 +4,7 @@ from core.processor import Processor
 import asyncio as asy
 class Flow_controller:
     def __init__(self):
-        self.config = Config.run()
+        self.config = Config.run("real")
         self.mode = self.config.mode
         self.fetcher_no = self.config.fetcher_no
         self.processor_no = self.config.processor_no
